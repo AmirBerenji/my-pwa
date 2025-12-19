@@ -5,6 +5,7 @@ export default function Home() {
       <p>This page works offline.</p>
       <p>Salam</p>
       <p>Hi......</p>
+      <p>test update</p>
     </main>
   );
 }
